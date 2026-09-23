@@ -1,6 +1,6 @@
 # repo init -u https://github.com/LineageOS/android.git -b lineage-23.0 --git-lfs
 # repo init --depth=1 -u https://github.com/ProjectMatrixx/android -b 16.2 --git-lfs
-repo init --depth=1 --no-repo-verify --git-lfs -u https://github.com/ProjectInfinity-X/manifest -b 16 -g default,-mips,-darwin,-notdefault
+repo init --depth=1 --no-repo-verify --git-lfs -u https://github.com/ProjectInfinity-X/manifest -b 17 -g default,-mips,-darwin,-notdefault
 # repo init -u https://github.com/RisingOS-Revived/android -b sixteen --git-lfs
 # repo init --depth=1 -u https://github.com/VoltageOS/manifest.git -b 17 --git-lfs
 # repo sync
